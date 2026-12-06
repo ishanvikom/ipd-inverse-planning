@@ -6,7 +6,7 @@ Final project for 6.4120 / 9.66 (computational cognitive science). All agent cog
 
 ## AI usage declaration
 
-This project was built with Claude (Anthropic) as an AI coding and writing assistant, as permitted by the course's final-project AI policy. Claude helped implement the models in memo/JAX, the fitting, recovery and bootstrap scripts, and the figures, and helped draft the write-up. The research question, design decisions and interpretation of results are mine to explain and defend.
+This project was built with Claude (Anthropic) as an AI coding and writing assistant, as permitted by the course's final-project AI policy. Claude helped implement the models in memo/JAX, the fitting, recovery and bootstrap scripts, and the figures. The research question, design decisions, all of the writing and interpretation of results are mine to explain and defend.
 
 ## Question
 
