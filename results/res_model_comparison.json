@@ -1,0 +1,47 @@
+[
+ {
+  "model": "Memory-one 1 class",
+  "k": 5,
+  "train_nll": 9673.4,
+  "test_nll": 4612.5,
+  "test_nll_per_dec": 0.4019,
+  "bic_train": 19397.1,
+  "test_lik_ratio_vs_chance": 1.3381
+ },
+ {
+  "model": "Memory-one 3 classes",
+  "k": 17,
+  "train_nll": 9412.8,
+  "test_nll": 4551.9,
+  "test_nll_per_dec": 0.3966,
+  "bic_train": 18996.6,
+  "test_lik_ratio_vs_chance": 1.3451
+ },
+ {
+  "model": "Model A last-round",
+  "k": 21,
+  "train_nll": 9436.2,
+  "test_nll": 4478.5,
+  "test_nll_per_dec": 0.3902,
+  "bic_train": 19083.7,
+  "test_lik_ratio_vs_chance": 1.3538
+ },
+ {
+  "model": "Model B inv. planning",
+  "k": 21,
+  "train_nll": 10111.3,
+  "test_nll": 4788.4,
+  "test_nll_per_dec": 0.4173,
+  "bic_train": 20433.9,
+  "test_lik_ratio_vs_chance": 1.3177
+ },
+ {
+  "model": "Model B-R + reciprocity",
+  "k": 23,
+  "train_nll": 10077.2,
+  "test_nll": 4792.5,
+  "test_nll_per_dec": 0.4176,
+  "bic_train": 20385.7,
+  "test_lik_ratio_vs_chance": 1.3172
+ }
+]
